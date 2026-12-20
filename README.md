@@ -1,30 +1,23 @@
 # Embedded Linux Workshop Assessment
 
-This repository contains my work for a 5-day Embedded Linux Workshop.
+This repository contains my hands-on assessment submissions completed as part of the 5-day Embedded Linux Workshop. Each day focuses on essential Linux concepts, commands, system administration and practical exercises.
 
-## Workshop Tasks
+## Day-wise Activities
 
-| Day | Topic |
-|---|---|
-| Day 1 | User and Group Management |
-| Day 2 | APT Package Management |
-| Day 3 | Service Management |
-| Day 4 | Process Management |
-| Day 5 | File Permissions and Security Auditing |
+### Day 1 – User and Group Management
+Understanding Linux user and group administration, including creating, modifying and managing user accounts and groups.
 
-## Repository Structure
+### Day 2 – APT Package Management
+Learning package management using APT commands to install, update, upgrade, search and remove software packages.
 
-```text
-Embedded-Linux-Workshop-Assessment/
-├── Day 1 - User and Group Management/
-├── Day 2 - APT Package Management/
-├── Day 3 - Service Management/
-├── Day 4 - Process Management/
-└── Day 5 - File Permissions and Security Auditing/
-```
+### Day 3 – Service Management
+Exploring Linux services and learning to start, stop, restart, enable and check the status of system services using `systemctl`.
 
-## Platform
+### Day 4 – Process Management
+Understanding running processes, monitoring system activity and managing processes using Linux commands.
 
-- Operating System: Ubuntu 22.04.5 LTS
-- Version Control: Git
-- Hosting Platform: GitHub
+### Day 5 – File Permissions and Security Auditing
+Learning file and directory permissions, ownership management and basic security auditing to maintain system access control.
+
+## Submission Format
+All five days of assessment tasks are organized into their respective folders and submitted in PDF format.
